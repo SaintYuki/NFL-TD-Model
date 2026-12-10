@@ -71,7 +71,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 4065,00-0033876,Derek Barnett,CLE,DE,2.0,LDE,Questionable,Hamstring,Active,9.0
 5845, 00-0035232,Dwayne Haskins,PIT,QB,,,,,Active,3.0
 2025,00-0030669,Albert Wilson,,WR,,,,,Active,9.0
-5534,00-0034248,Elijah Campbell,NYG,DB,2.0,SS,Questionable,Hamstring,Active,8.0
+5534,00-0034248,Elijah Campbell,NYG,DB,2.0,SS,,,Active,8.0
 19,00-0026158,Joe Flacco,CIN,QB,2.0,QB,,,Active,18.0
 5296, 00-0034119,Elijah Wellman,,FB,,,,,Active,4.0
 4216,00-0033566,Desmond King,,DB,,,,,Active,8.0
@@ -89,7 +89,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3484,00-0032685,Nelson Spruce,,WR,,,,,Inactive,6.0
 2676,00-0031728,Zach Vigil,,LB,,,,,Inactive,7.0
 6374, 00-0035484,Drew Belcher,,TE,,,,,Active,3.0
-4054,00-0033217,Mo Alie-Cox,IND,TE,4.0,TE,IR,Groin,Inactive,9.0
+4054,00-0033217,Mo Alie-Cox,IND,TE,5.0,TE,IR,Groin,Inactive,9.0
 1550,00-0029857,Ryan Griffin,,QB,,,,,Active,10.0
 4969,00-0034773,Vita Vea,TB,DT,1.0,NT,,,Active,8.0
 623,00-0027648,Rodger Saffold,,G,,,,,Active,14.0
@@ -273,7 +273,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 1169, 00-0029665,Robert Griffin,,QB,,,,,Inactive,10.0
 5952, 00-0034944,Chase Hansen,,LB,,,,,Active,4.0
 3383,00-0032943,Riley Dixon,TB,P,,P,,,Active,10.0
-829,00-0027973,Andy Dalton,ATL,QB,2.0,QB,,,Active,15.0
+829,00-0027973,Andy Dalton,ATL,QB,1.0,QB,,,Active,15.0
 5657,00-0034458,Asantay Brown,,OLB,,,,,Active,4.0
 1023,00-0027953,Mike Pouncey,,C,,,,,Injured Reserve,11.0
 6431, 00-0035080,Nydair Rouse,,CB,,,,,Active,3.0
@@ -363,7 +363,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 4986,00-0034759,Kolton Miller,LV,T,,OL,,,Active,8.0
 1242,00-0029193,Bruce Irvin,,LB,,,,,Active,12.0
 4302,00-0033232,Quincy Mauger,,SS,,,,,Active,5.0
-6214, 00-0035680,Quincy Williams,CLE,LB,1.0,LOLB,,,Active,7.0
+6214, 00-0035680,Quincy Williams,CLE,LB,1.0,LOLB,Questionable,Ankle,Active,7.0
 1844,00-0031156,Tyler Ott,WAS,LS,,LS,,,Active,12.0
 6382, 00-0035110,Tito Odenigbo,,DT,,,,,Active,3.0
 3650,00-0032362,Maurice Harris,,WR,,,,,Inactive,6.0
@@ -380,7 +380,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 929,00-0028069,Davon House,,CB,,,,,Injured Reserve,11.0
 4666,00-0033702,Younghoe Koo,,K,,,,,Active,9.0
 5092,00-0034393,Troy Fumagalli,,TE,,,,,Active,6.0
-2197,00-0031236,Brandin Cooks,SF,WR,,,,,Active,12.0
+2197,00-0031236,Brandin Cooks,SF,WR,7.0,SWR,,,Active,12.0
 1718,00-0029119,Derek Carrier,,TE,,,,,Active,10.0
 3623,00-0032484,Vontarrius Dora,,OLB,,,,,Active,6.0
 6236, 00-0035212,Travon McMillian,,RB,,,,,Active,3.0
@@ -390,7 +390,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6119, 00-0035707,Devin White,DET,LB,2.0,MLB,,,Active,7.0
 3568, 00-0032609,Marken Michel,,WR,,,,,Active,7.0
 5594,00-0034324,Jamar Summers,,FS,,,,,Active,4.0
-6306, 00-0035112,Patrick Mekari,JAX,OL,,OL,IR,Back,Inactive,7.0
+6306, 00-0035112,Patrick Mekari,JAX,OL,,OL,,,Active,7.0
 4625,00-0033686,Hunter Dimick,,OLB,,,,,Active,5.0
 5322,00-0034284,James Looney,,TE,,,,,Active,4.0
 550,00-0027881,Jerry Hughes,,DE,,,,,Active,15.0
@@ -557,7 +557,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6205, 00-0034918,Brandon Silvers,,QB,,,,,Active,3.0
 1052,00-0029607,Demario Davis,NYJ,LB,1.0,RILB,,,Active,14.0
 1538,00-0029786,Ryan Schraeder,,T,,,,,Inactive,9.0
-4037,00-0033921,Chris Godwin Jr.,TB,WR,2.0,SWR,,,Active,9.0
+4037,00-0033921,Chris Godwin Jr.,TB,WR,2.0,SWR,Questionable,Shoulder,Active,9.0
 153,00-0026330,Ahtyba Rubin,,DT,,,,,Inactive,12.0
 5244,00-0034141,Devin Gray,,WR,,,,,Active,4.0
 5783,00-0034871,Christian Boutte,,CB,,,,,Active,4.0
@@ -565,7 +565,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 1709,00-0029731,Fozzy Whittaker,,RB,,,,,Inactive,7.0
 6485, 00-0035166,Azeez Al-Shaair,HOU,LB,1.0,MLB,IR,Groin,Inactive,7.0
 3176,00-0033058,Reggie Ragland,,LB,,,,,Active,7.0
-4415,00-0033381,Adam Butler,LV,DT,1.0,RDT,Out,Concussion,Active,9.0
+4415,00-0033381,Adam Butler,LV,DT,1.0,RDT,,,Active,9.0
 5137,00-0034286,Richie James,,WR,,,,,Active,6.0
 6569, 00-0035463,Malcolm Pridgeon,,G,,,,,Active,3.0
 2170, 00-0031281,Ra'Shede Hageman,,DT,,,,,Injured Reserve,6.0
@@ -591,7 +591,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2372,00-0032255,A.J. Cann,,OL,,,,,Active,8.0
 2278,00-0031084,Eric Pinkins,,LB,,,,,Inactive,6.0
 983,00-0028177,Mike Person,,G,,,,,Active,11.0
-260, 00-0026300,Josh Johnson,ARI,QB,3.0,QB,,,Active,18.0
+260, 00-0026300,Josh Johnson,ARI,QB,2.0,QB,,,Active,18.0
 2711,00-0031800,Taylor Heinicke,,QB,,,,,Active,10.0
 5416,00-0034545,Brandon Facyson,,CB,,,,,Inactive,6.0
 1202,00-0028872,Johnny Hekker,,P,,,,,Active,14.0
@@ -654,7 +654,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3239,00-0033117,Bronson Kaufusi,GB,TE,,,,,Active,6.0
 4736,00-0034008,Eric Nzeocha,,OLB,,,,,Inactive,5.0
 1952,00-0031087,Andre Hal,,FS,,,,,Inactive,8.0
-1339,00-0030061,Zach Ertz,PHI,TE,1.0,TE,,,Active,13.0
+1339,00-0030061,Zach Ertz,PHI,TE,2.0,TE,,,Active,13.0
 1272,00-0028834,Craig Robertson,,LB,,,,,Inactive,10.0
 5155,00-0034493,Corey Willis,,WR,,,,,Active,4.0
 4184,00-0033966,Bucky Hodges,,TE,,,,,Active,5.0
@@ -663,7 +663,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5676,00-0034566,Kyle Queiro,,ILB,,,,,Active,4.0
 296,00-0022161,Terrell Suggs,,LB,,,,,Active,19.0
 5878, 00-0035624,N'Keal Harry,,TE,,,,,Active,5.0
-3322,00-0032424,DJ Reader,NYG,DT,1.0,RDE,Questionable,Knee,Active,10.0
+3322,00-0032424,DJ Reader,NYG,DT,1.0,RDE,,,Active,10.0
 1814,00-0031335,Cyrus Kouandjio,,T,,,,,Inactive,8.0
 3390,00-0032449,Lachlan Edwards,,P,,,,,Active,6.0
 1381,00-0030442,John Simon,,LB,,,,,Active,9.0
@@ -731,7 +731,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 4250,00-0033967,Sam Rogers,,FB,,,,,Active,5.0
 6712, 00-0035701,Marcus Simms,,WR,,,,,Inactive,5.0
 4860,00-0034058,Jon Toth,,C,,,,,Active,5.0
-2468,00-0032065,Bradley Pinion,MIA,P,,P,Questionable,Groin,Active,11.0
+2468,00-0032065,Bradley Pinion,MIA,P,,P,IR,Groin,Inactive,11.0
 3433,00-0032543,Alex Erickson,,WR,,,,,Active,9.0
 3408,00-0032930,Oni Omoile,,G,,,,,Active,6.0
 1301,00-0028374,Kyle Nelson,,LS,,,,,Active,11.0
@@ -747,7 +747,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5946, 00-0035699,Jamel Dean,PIT,CB,1.0,RCB,,,Active,7.0
 2535,00-0031961,Mark Nzeocha,,LB,,,,,Active,7.0
 2999,00-0031911,Rick Lovato,,LS,,,,,Active,10.0
-4443,00-0033439,Pharaoh Brown,IND,TE,3.0,TE,,,Active,9.0
+4443,00-0033439,Pharaoh Brown,IND,TE,4.0,TE,,,Active,9.0
 6150, 00-0035245,Max Scharping,,OL,,,,,Active,7.0
 6255, 00-0035430,Bradford Lemmons,,CB,,,,,Active,3.0
 1507,00-0030064,Jon Bostic,,LB,,,,,Inactive,10.0
@@ -774,7 +774,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5443,00-0034107,Jeff Holland,,LB,,,,,Inactive,4.0
 643,00-0027866,Earl Thomas,,FS,,,,,Active,12.0
 6469, 00-0035083,Davis Koppenhaver,,TE,,,,,Active,3.0
-3172,00-0032378,DeForest Buckner,SF,DT,1.0,RDT,Questionable,Neck,Active,10.0
+3172,00-0032378,DeForest Buckner,SF,DT,1.0,RDT,,,Active,10.0
 2736,00-0031982,Nordly Capi,,DE,,,,,Inactive,7.0
 5194,00-0034101,Matt Flanagan,,TE,,,,,Inactive,4.0
 4567,00-0033652,Channing Stribling,,CB,,,,,Active,5.0
@@ -803,7 +803,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 167,00-0019596,Tom Brady,,QB,,,,,Active,23.0
 681,00-0026714,Nick Sundberg,,LS,,,,,Active,13.0
 4219,00-0033955,Jeremy McNichols,WAS,RB,5.0,RB,IR,Foot,Inactive,9.0
-4135,00-0033935,Trey Hendrickson,BAL,DE,1.0,ROLB,,,Active,9.0
+4135,00-0033935,Trey Hendrickson,BAL,DE,1.0,ROLB,Questionable,Elbow,Active,9.0
 5146,00-0034140,Matt Gono,,OT,,,,,Active,4.0
 6093, 00-0035280,Jake Bailey,ATL,P,,P,,,Active,7.0
 4136,00-0033551,Rasul Douglas,WAS,CB,1.0,LCB,,,Active,9.0
@@ -837,7 +837,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 4892,00-0034855,Baker Mayfield,TB,QB,1.0,QB,,,Active,8.0
 4532, 00-0033612,Sojourn Shelton,,CB,,,,,Inactive,5.0
 3227,00-0033059,T.J. Green,HOU,DB,,,,,Active,6.0
-4137,00-0033553,James Conner,ARI,RB,4.0,RB,IR,Foot,Inactive,9.0
+4137,00-0033553,James Conner,ARI,RB,3.0,RB,IR,Foot,Inactive,9.0
 1116,00-0029600,Andre Branch,,LB,,,,,Inactive,10.0
 6051, 00-0035306,Darryl Johnson,,DE,,,,,Inactive,4.0
 1443,00-0030538,Johnathan Cyprien,JAX,SS,,,,,Active,11.0
@@ -889,7 +889,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 4173,00-0033940,Jaleel Johnson,,DT,,,,,Active,7.0
 1612,00-0030151,Tyler Bray,,QB,,,,,Inactive,9.0
 6186, 00-0034992,Armon Watts,,DT,,,,,Active,6.0
-5947, 00-0034960,Jakobi Meyers,JAX,WR,1.0,RWR,Questionable,Ankle,Active,7.0
+5947, 00-0034960,Jakobi Meyers,JAX,WR,2.0,RWR,,,Active,7.0
 5651,00-0034470,Toby Weathersby,,OT,,,,,Active,4.0
 5681,00-0034443,Johnathan Alston,,FS,,,,,Active,4.0
 4063,00-0033875,Haason Reddick,,LB,,,,,Active,9.0
@@ -899,7 +899,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6610, 00-0035020,Demetrius Flannigan-Fowles,,LB,,,Questionable,Undisclosed,Inactive,7.0
 3222,00-0032388,Deion Jones,,LB,,,,,Active,10.0
 5659,00-0034586,John Atkins,,DT,,,,,Active,4.0
-6183, 00-0035272,Andrew Van Ginkel,MIN,LB,1.0,ROLB,,,Active,7.0
+6183, 00-0035272,Andrew Van Ginkel,MIN,LB,1.0,ROLB,Out,Shoulder,Inactive,7.0
 2462,00-0032112,J.J. Nelson,,WR,,,,,Active,7.0
 5215,00-0034217,Tray Matthews,,FS,,,,,Active,4.0
 5871, 00-0035248,Zach Allen,DEN,DE,1.0,RDE,,,Active,7.0
@@ -946,7 +946,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3421,00-0032344,Sterling Bailey,,DE,,,,,Active,6.0
 242,00-0024183,Brent Grimes,,CB,,,,,Inactive,16.0
 4820, 00-0033363,David Rivers,,CB,,,,,Inactive,5.0
-4771,00-0029685,Greg Van Roten,NE,OG,,OL,,,Active,14.0
+4771,00-0029685,Greg Van Roten,NE,OG,,,,,Active,14.0
 5364,00-0034338,Joshua Frazier,,NT,,,,,Active,4.0
 6659, 00-0035567,Craig Reynolds,TB,RB,,,,,Active,7.0
 5573,00-0034305,Greer Martini,,OLB,,,,,Active,4.0
@@ -1023,15 +1023,15 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5262,00-0034087,Steve Ishmael,,WR,,,,,Inactive,4.0
 6040, 00-0035356,Tyree Jackson,,TE,,,Questionable,Undisclosed,Active,7.0
 5209,00-0034208,Mike Boone,,RB,,,,,Active,7.0
-4663,00-0033699,Austin Ekeler,WAS,RB,2.0,RB,Questionable,Knee,Active,9.0
+4663,00-0033699,Austin Ekeler,WAS,RB,2.0,RB,,,Active,9.0
 1159,00-0029672,Riley Reiff,,T,,,,,Active,12.0
 943,00-0027981,Kyle Rudolph,,TE,,,,,Active,12.0
 5902, 00-0035022,Penny Hart,,WR,,,,,Inactive,4.0
 5717,00-0034689,Manase Hungalu,,OLB,,,,,Active,4.0
-5944, 00-0035687,Bobby Okereke,CAR,LB,1.0,LILB,,,Active,7.0
+5944, 00-0035687,Bobby Okereke,CAR,LB,2.0,LILB,,,Active,7.0
 1980,00-0031191,Luke Bowanko,,C,,,,,Inactive,8.0
-4092,00-0033546,Dalvin Tomlinson,LAC,DT,1.0,NT,Questionable,Knee,Active,9.0
-3220,00-0032387,Jarran Reed,SEA,DT,1.0,RDE,Questionable,Toe,Active,10.0
+4092,00-0033546,Dalvin Tomlinson,LAC,DT,1.0,NT,,,Active,9.0
+3220,00-0032387,Jarran Reed,SEA,DT,1.0,RDE,,,Active,10.0
 2613,00-0032094,Tyrell Adams,,LB,,,,,Active,7.0
 690,00-0027812,Dekoda Watson,,LB,,,,,Active,12.0
 2436,00-0032064,DeAndre Smelter,,WR,,,,,Inactive,7.0
@@ -1084,7 +1084,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5110,00-0034411,Russell Gage,,WR,,,,,Active,7.0
 3159,00-0032380,Laremy Tunsil,WAS,OL,,OL,IR,Triceps,Inactive,10.0
 6363, 00-0035374,Michael Walker,,WR,,,,,Active,3.0
-3321,00-0033040,Tyreek Hill,,WR,,,Questionable,Knee - ACL,Active,10.0
+3321,00-0033040,Tyreek Hill,,WR,,,Sus,Suspension,Active,10.0
 6458, 00-0034958,Tyree St. Louis,,OT,,,,,Active,3.0
 605,00-0027701,Everson Griffen,,DE,,,,,Active,12.0
 2443,00-0032201,Ben Heeney,,LB,,,,,Injured Reserve,5.0
@@ -1095,7 +1095,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5815, 00-0034641,Chris Jones,,CB,,,,,Active,4.0
 6185, 00-0035282,Easton Stick,TB,QB,2.0,QB,,,Active,7.0
 2655,00-0032081,Nick Dzubnar,,LB,,,,,Active,7.0
-5048,00-0034780,Isaac Yiadom,CHI,CB,,,,,Active,8.0
+5048,00-0034780,Isaac Yiadom,CHI,CB,2.0,LCB,,,Active,8.0
 6361, 00-0035366,Raphael Leonard,,WR,,,,,Active,3.0
 4153,00-0033953,Jordan Leggett,,TE,,,,,Inactive,5.0
 487,00-0026502,Ricky Jean-Francois,,DT,,,,,Inactive,13.0
@@ -1175,7 +1175,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3178,00-0032760,Josh Doctson,,WR,,,,,Active,6.0
 2344,00-0031551,Eddie Goldman,,DT,,,,,Active,11.0
 3215,00-0033050,Xavien Howard,,DB,,,,,Inactive,9.0
-5454,00-0034114,Coleman Shelton,LAR,OL,,OL,Out,Hamstring,Active,8.0
+5454,00-0034114,Coleman Shelton,LAR,OL,,OL,Questionable,Hamstring,Active,8.0
 1480,00-0030505,D.J. Fluker,,T,,,,,Inactive,11.0
 745,00-0025399,Marshawn Lynch,,RB,,,,,Injured Reserve,15.0
 6421, 00-0035414,Jalen Guyton,,WR,,,,,Active,5.0
@@ -1196,8 +1196,8 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 1808,00-0031171,Preston Brown,,LB,,,,,Active,8.0
 5558,00-0034240,Marcus Martin,,RB,,,,,Active,4.0
 1233,00-0029255,Bobby Wagner,DET,LB,,,,,Active,14.0
-5346,00-0034431,Zaire Franklin,GB,LB,1.0,RILB,Questionable,Shin,Active,8.0
-4351,00-0033375,Tim Patrick,NYJ,WR,4.0,LWR,,,Active,9.0
+5346,00-0034431,Zaire Franklin,GB,LB,1.0,RILB,,,Active,8.0
+4351,00-0033375,Tim Patrick,NYJ,WR,5.0,LWR,,,Active,9.0
 1639,00-0029889,Patrick Omameh,,OL,,,,,Active,9.0
 2614,00-0032162,T.Y. McGill,,DT,,,,,Active,9.0
 5433,00-0034105,Ranthony Texada,,CB,,,NA,,Inactive,4.0
@@ -1222,7 +1222,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 4361,00-0033337,Brandon Bell,,ILB,,,,,Inactive,5.0
 5768,00-0034841,Brandon Bryant,,SS,,,,,Inactive,4.0
 4090,00-0033461,Raekwon McMillan,,LB,,,,,Active,8.0
-5057,00-0034359,Tyquan Lewis,DET,DE,,,,,Active,8.0
+5057,00-0034359,Tyquan Lewis,,DE,,,,,Active,8.0
 4689,00-0033819,Jamal Carter,,DB,,,,,Inactive,5.0
 4735,00-0034009,Alex Jenkins,,DE,,,,,Inactive,5.0
 6429, 00-0035044,J.T. Hassell,,DB,,,,,Active,3.0
@@ -1251,7 +1251,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5431,00-0034100,Shay Fields,,WR,,,,,Active,4.0
 4276,00-0033861,Mike Tyson,,SS,,,,,Inactive,5.0
 2397,00-0032227,Jeff Heuerman,,TE,,,,,Active,7.0
-5991, 00-0034973,Maxx Crosby,LV,DE,1.0,LDE,,,Active,7.0
+5991, 00-0034973,Maxx Crosby,LV,DE,1.0,LDE,Questionable,Back,Active,7.0
 3842,00-0032932,Ryan O'Malley,,TE,,,,,Inactive,6.0
 3312,00-0032975,Jonathan Williams,,RB,,,,,Active,8.0
 2245, 00-0031044,Troy Niklas,,TE,,,,,Injured Reserve,6.0
@@ -1263,7 +1263,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5976, 00-0035454,Karan Higdon,,RB,,,,,Inactive,3.0
 4503,00-0033503,Arthur Maulet,,CB,,,,,Active,9.0
 4478,00-0033432,Jonathan Moxey,,CB,,,,,Active,5.0
-1088,00-0029316,Kelvin Beachum,,OL,,,,,Active,14.0
+1088,00-0029316,Kelvin Beachum,DET,OL,,,,,Active,14.0
 4148,00-0033463,Carl Lawson,IND,DE,3.0,LDE,,,Active,9.0
 5627,00-0034604,Andrew Trumbetti,,DE,,,,,Active,4.0
 2673,00-0031868,Damiere Byrd,,WR,,,,,Active,9.0
@@ -1271,7 +1271,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2383,00-0032059,P.J. Williams,,CB,,,,,Active,8.0
 6710, 00-0035691,Josh Caldwell,,RB,,,,,Active,3.0
 3265,00-0033010,Sheldon Day,,DT,,,,,Active,10.0
-4981,00-0034837,Calvin Ridley,TEN,WR,4.0,LWR,,,Active,8.0
+4981,00-0034837,Calvin Ridley,TEN,WR,3.0,LWR,,,Active,8.0
 4102,00-0033904,Dion Dawkins,BUF,OT,,OL,,,Active,9.0
 4171,00-0033943,Josh Reynolds,,WR,,,,,Active,9.0
 4573,00-0033661,Lewis Neal,,DT,,,,,Inactive,5.0
@@ -1303,7 +1303,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 1858,00-0031414,Dexter McDougle,,CB,,,,,Inactive,8.0
 1035,00-0029570,Nate Ebner,NYG,DB,,,,,Inactive,10.0
 4374,00-0033350,Donatello Brown,,CB,,,,,Inactive,5.0
-5859, 00-0035676,A.J. Brown,NE,WR,5.0,LWR,IR,Hamstring,Inactive,7.0
+5859, 00-0035676,A.J. Brown,NE,WR,6.0,LWR,IR,Hamstring,Inactive,7.0
 441,00-0026944,Captain Munnerlyn,,CB,,,,,Inactive,13.0
 2645,00-0032007,Quinton Dunbar,,CB,,,,,Active,7.0
 2333,00-0032234,Laken Tomlinson,GB,OL,,OL,,,Active,11.0
@@ -1318,11 +1318,11 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3270,00-0033121,B.J. Goodson,,LB,,,,,Injured Reserve,6.0
 2487,00-0031953,Geremy Davis,,WR,,,,,Active,7.0
 5937, 00-0035216,Diontae Johnson,,WR,,,,,Active,6.0
-4693,00-0033831,Andrew Wylie,WAS,G,,OL,Questionable,Hip,Active,9.0
+4693,00-0033831,Andrew Wylie,WAS,G,,OL,,,Active,9.0
 2720,00-0031491,Brian Peters,,LB,,,,,Inactive,7.0
 3335,00-0032896,Drew Kaser,,P,,,,,Active,6.0
 4263,00-0033295,Elijah McGuire,KC,RB,,,,,Active,5.0
-3973,00-0033868,Myles Garrett,LAR,DE,1.0,ROLB,,,Active,9.0
+3973,00-0033868,Myles Garrett,LAR,DE,1.0,ROLB,Questionable,Hamstring,Active,9.0
 6725, 00-0035729,Rishard Cook,,G,,,,,Active,3.0
 1310,00-0029144,Tom Compton,,OL,,,,,Inactive,11.0
 5577,00-0034289,Ryan Hunter,,G,,,,,Active,4.0
@@ -1355,12 +1355,12 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3447,00-0032963,Cayleb Jones,,WR,,,,,Active,6.0
 2309,00-0031544,Amari Cooper,,WR,,,,,Active,10.0
 754,00-0027723,Al Woods,,DT,,,,,Active,14.0
-5362,00-0034429,Jordan Mailata,PHI,T,,OL,,,Active,8.0
+5362,00-0034429,Jordan Mailata,PHI,T,,OL,Questionable,Ankle,Active,8.0
 1659,00-0030017,Will Pericak,,G,,,,,Active,9.0
 2378,00-0032058,Tevin Coleman,,RB,,,,,Active,8.0
 4664,00-0033700,Nigel Harris,,ILB,,,,,Active,5.0
 5469,00-0034124,Chris Schleuger,,G,,,NA,,Inactive,4.0
-4866,00-0034844,Saquon Barkley,PHI,RB,1.0,RB,Questionable,Neck,Active,8.0
+4866,00-0034844,Saquon Barkley,PHI,RB,1.0,RB,,,Active,8.0
 5971, 00-0034969,Ben Banogu,,DE,,,,,Active,4.0
 1500,00-0030472,Jordan Reed,,TE,,,,,Injured Reserve,9.0
 4395,00-0033405,Torry McTyer,,CB,,,,,Active,5.0
@@ -1536,7 +1536,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2357,00-0031557,Jordan Phillips,,DE,,,Questionable,Ankle,Active,11.0
 6215, 00-0035263,Wes Martin,,G,,,,,Active,4.0
 1561,00-0030387,Steven Means,,LB,,,,,Inactive,10.0
-5901, 00-0035234,Tytus Howard,CLE,OL,,OL,,,Active,7.0
+5901, 00-0035234,Tytus Howard,CLE,OL,,OL,Questionable,Knee,Active,7.0
 5097,00-0034399,Wyatt Teller,HOU,G,,OL,,,Active,8.0
 6571, 00-0035349,Tre Watson,,ILB,,,,,Active,3.0
 5943, 00-0035274,Ross Pierschbacher,,OL,,,,,Active,4.0
@@ -1544,7 +1544,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6385, 00-0035606,Matt Colburn,,RB,,,,,Active,3.0
 1032,00-0029409,Mychal Kendricks,,LB,,,,,Active,10.0
 490,00-0026544,Chase Daniel,,QB,,,,,Active,14.0
-6271, 00-0035208,Olamide Zaccheaus,ATL,WR,3.0,SWR,,,Active,7.0
+6271, 00-0035208,Olamide Zaccheaus,ATL,WR,4.0,SWR,,,Active,7.0
 4879,00-0033411,Francis Owusu,,WR,4.0,LWR,NA,,Inactive,3.0
 5756,00-0034795,Garrett Dickerson,,TE,,,,,Active,4.0
 563,00-0027858,Eric Berry,,SS,,,,,Inactive,12.0
@@ -1583,10 +1583,10 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5632,00-0034599,Elijah Norris,,ILB,,,,,Active,4.0
 4270, 00-0033531,Colin Holba,CIN,LS,,,,,Active,5.0
 5336,00-0034166,Ade Aruna,,DE,,,,,Active,4.0
-6419, 00-0035227,P.J. Locke,DAL,DB,1.0,SS,Questionable,Concussion,Active,7.0
+6419, 00-0035227,P.J. Locke,DAL,DB,1.0,SS,,,Active,7.0
 823,00-0028103,Pernell McPhee,,LB,,,,,Active,11.0
 4983,00-0034827,DJ Moore,BUF,WR,1.0,LWR,,,Active,8.0
-5022,00-0034351,Dallas Goedert,PHI,TE,5.0,TE,Doubtful,Shoulder,Active,8.0
+5022,00-0034351,Dallas Goedert,PHI,TE,1.0,TE,Questionable,Shoulder,Active,8.0
 735,00-0026019,Danny Woodhead,,RB,,,,,Inactive,12.0
 616,00-0027696,Jimmy Graham,,TE,,,,,Active,14.0
 1574,00-0030590,Jonathan Cooper,DEN,G,,,,,Active,13.0
@@ -1666,7 +1666,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 1716,00-0029068,Derrick Coleman,,FB,,,,,Inactive,10.0
 5133,00-0034439,Tyler Conklin,DET,TE,3.0,TE,,,Active,8.0
 3248,00-0032954,Isaac Seumalo,ARI,G,,OL,,,Active,10.0
-6315, 00-0035352,Tyrel Dodson,CAR,LB,2.0,RILB,,,Active,7.0
+6315, 00-0035352,Tyrel Dodson,CAR,LB,1.0,LILB,,,Active,7.0
 5734,00-0034709,C.J. Duncan,,WR,,,,,Active,4.0
 6570, 00-0035336,Deion Calhoun,,G,,,,,Active,3.0
 5630,00-0034600,Nick Orr,,SS,,,,,Active,4.0
@@ -1682,12 +1682,12 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6370, 00-0035443,Damion Jeanpiere,,WR,,,,,Active,3.0
 5953, 00-0035595,Demarcus Christmas,,DT,,,,,Active,3.0
 5345,00-0034424,Matthew Adams,,LB,,,,,Active,7.0
-5222,00-0034446,Jalen Davis,CIN,CB,1.0,NB,IR,Hamstring,Inactive,8.0
+5222,00-0034446,Jalen Davis,CIN,CB,1.0,NB,,,Active,8.0
 2374,00-0032211,Tyler Lockett,,WR,,,,,Active,11.0
 4126,00-0033918,Fabian Moreau,WAS,CB,2.0,RCB,,,Active,9.0
 3260,00-0032396,Vincent Valentine,,NT,,,,,Inactive,6.0
 4649,00-0033744,Chad Wheeler,,T,,,,,Active,5.0
-3357,00-0032434,Brandon Allen,,QB,,,,,Active,10.0
+3357,00-0032434,Brandon Allen,NE,QB,,,,,Active,10.0
 2178,00-0031383,Dezmen Southward,,CB,,,,,Inactive,6.0
 6268, 00-0035189,Matthew Wright,,K,,,,,Active,7.0
 3439,00-0032701,Jake Brendel,SF,OL,,OL,,,Active,10.0
@@ -1766,7 +1766,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2403,00-0032150,Steven Nelson,,CB,,,,,Active,10.0
 5634,00-0034607,Michael Joseph,,CB,,,,,Inactive,4.0
 4257,00-0033977,Jack Tocho,,FS,,,,,Active,5.0
-5894, 00-0035697,Germaine Pratt,,LB,,,,,Active,7.0
+5894, 00-0035697,Germaine Pratt,CLE,LB,,,,,Active,7.0
 4001,00-0033191,Jeff Knox,,OLB,,,,,Active,5.0
 2016,00-0030997,Zach Fulton,,OL,,,,,Injured Reserve,8.0
 4175,00-0033840,Chad Hansen,,WR,,,,,Active,5.0
@@ -1833,7 +1833,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2827,00-0031795,DeShawn Williams,,DT,,,,,Active,10.0
 6658, 00-0035566,Austin Maloata,,NT,,,,,Active,3.0
 5928, 00-0035292,David Long,,LB,,,,,Active,5.0
-4177,00-0033555,Mack Hollins,NE,WR,2.0,RWR,Questionable,Ankle,Active,9.0
+4177,00-0033555,Mack Hollins,NE,WR,2.0,RWR,,,Active,9.0
 4238,00-0033579,Xavier Woods,,DB,,,,,Active,9.0
 5605,00-0034341,Matthew Thomas,,OLB,,,,,Inactive,4.0
 375,00-0027081,Glover Quin,,FS,,,,,Injured Reserve,13.0
@@ -1856,7 +1856,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5172,00-0034190,Alvin Jones,,ILB,,,,,Inactive,4.0
 4601,00-0033756,Josh Thornton,,CB,,,,,Active,5.0
 95,00-0026156,Dominique Rodgers-Cromartie,,CB,,,,,Active,14.0
-2353,00-0032103,Denzel Perryman,LAC,LB,2.0,RILB,,,Active,11.0
+2353,00-0032103,Denzel Perryman,LAC,LB,3.0,RILB,,,Active,11.0
 6010, 00-0034940,Chidi Okeke,,OT,,,,,Active,3.0
 6456, 00-0034963,Tyler Gauthier,,OT,,,,,Active,3.0
 3359,00-0032796,Dadi Nicolas,,OLB,,,,,Inactive,6.0
@@ -1916,9 +1916,9 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 471,00-0026844,Garrison Sanborn,,LS,,,,,Active,14.0
 1043,00-0029542,Stephon Gilmore,,CB,,,,,Active,13.0
 6547, 00-0035214,Isaiah Wharton,,SS,,,,,Inactive,3.0
-1407,00-0029963,Chris Hubbard,,T,,,,,Active,13.0
+1407,00-0029963,Chris Hubbard,DET,T,,,,,Active,13.0
 3327,00-0032426,Alex Collins,,RB,,,,,Active,6.0
-5020,00-0034800,B.J. Hill,CIN,DT,2.0,LDT,Questionable,Ankle,Active,8.0
+5020,00-0034800,B.J. Hill,CIN,DT,2.0,LDT,,,Active,8.0
 2337,00-0032261,Malcom Brown,,DT,,,,,Active,7.0
 6608, 00-0035221,Stacy Keely,,DE,,,,,Inactive,3.0
 964,00-0027985,Lance Kendricks,,TE,,,,,Active,11.0
@@ -1947,7 +1947,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6223, 00-0035593,Juwann Winfree,,WR,,,,,Active,7.0
 1522,00-0030119,Sam Barrington,,LB,,,,,Injured Reserve,7.0
 236,00-0024338,Domata Peko,,DT,,,,,Inactive,16.0
-2393,00-0031565,Danielle Hunter,HOU,DE,1.0,RDE,Doubtful,Hamstring,Active,11.0
+2393,00-0031565,Danielle Hunter,HOU,DE,1.0,RDE,Questionable,Hamstring,Active,11.0
 5488,00-0034558,Joel Lanning,,OLB,,,,,Active,4.0
 2356,00-0031556,Nate Orchard,,DE,,,,,Active,7.0
 5885, 00-0035652,Ryan Finley,,QB,,,,,Inactive,3.0
@@ -1955,7 +1955,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6622, 00-0035017,Jacob Thieneman,,SS,,,,,Active,3.0
 1303,00-0027925,James Develin,,FB,,,,,Injured Reserve,11.0
 3183,00-0032967,Vernon Butler,,DT,,,,,Inactive,7.0
-5985, 00-0034981,Foster Moreau,HOU,TE,2.0,TE,,,Active,7.0
+5985, 00-0034981,Foster Moreau,HOU,TE,3.0,TE,,,Active,7.0
 4192,00-0033289,Corn Elder,,CB,,,,,Active,6.0
 4846, 00-0033199,Taybor Pepper,,LS,,,,,Active,9.0
 3340,00-0032429,Jerell Adams,,TE,,,,,Active,6.0
@@ -2025,9 +2025,9 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 1078,00-0028932,L.J. Fort,,LB,,,,,Active,10.0
 5480,00-0034526,C.J. Reavis,,CB,,,,,Inactive,4.0
 5757,00-0034801,Josh Woods,ATL,LB,3.0,RILB,,,Active,8.0
-5615,00-0034657,Matt Dickerson,JAX,DE,3.0,LDT,,,Active,8.0
+5615,00-0034657,Matt Dickerson,JAX,DE,,DL,IR,Undisclosed,Inactive,8.0
 2335,00-0032251,Damarious Randall,,CB,,,,,Active,7.0
-2306,00-0031503,Jameis Winston,NYG,QB,2.0,QB,Questionable,Hamstring,Active,11.0
+2306,00-0031503,Jameis Winston,NYG,QB,2.0,QB,,,Active,11.0
 3502,00-0032655,Romeo Okwara,,LB,,,,,Active,8.0
 1479,00-0030279,Keenan Allen,SF,WR,3.0,RWR,,,Active,13.0
 5061,00-0034350,Uchenna Nwosu,SEA,LB,1.0,ROLB,,,Active,8.0
@@ -2374,7 +2374,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3678,00-0032569,Wil Lutz,DEN,K,1.0,K,,,Active,10.0
 1984,00-0030821,Allen Hurns,MIA,WR,,,,,Active,8.0
 6297, 00-0035001,George Asafo-Adjei,,OT,,,,,Active,3.0
-6129, 00-0035674,Jerry Tillery,IND,DT,2.0,LDT,Out,Calf,Active,7.0
+6129, 00-0035674,Jerry Tillery,IND,DT,2.0,LDT,,,Active,7.0
 6605, 00-0035479,Cortrelle Simpson,,WR,,,,,Inactive,3.0
 4350,00-0033374,Ricky Ortiz,,FB,,,,,Active,5.0
 5711,00-0034738,Brian Womac,,OLB,,,,,Active,4.0
@@ -2495,7 +2495,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2113,00-0031079,Pat O'Donnell,,P,,,,,Active,11.0
 3224,00-0032389,Mackensie Alexander,,CB,,,,,Inactive,7.0
 3212, 00-0032810,Kalan Reed,,CB,,,,,Inactive,6.0
-5892, 00-0035685,David Montgomery,HOU,RB,1.0,RB,Questionable,Foot,Active,7.0
+5892, 00-0035685,David Montgomery,HOU,RB,4.0,RB,IR,Foot,Inactive,7.0
 5660,00-0034590,Frank Herron,,DE,,,,,Active,4.0
 2559,00-0031968,E.J. Bibbs,,TE,,,,,Injured Reserve,5.0
 6638, 00-0035180,Tommy Doles,,OT,,,,,Active,3.0
@@ -2561,7 +2561,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6541, 00-0035389,Keegan Render,,C,,,,,Active,3.0
 1390,00-0030290,Cobi Hamilton,,WR,,,,,Inactive,9.0
 6535, 00-0035322,Nate Becker,,TE,,,,,Inactive,3.0
-2543,00-0032071,Trent Brown,HOU,OL,,OL,,,Active,11.0
+2543,00-0032071,Trent Brown,HOU,OL,,OL,Questionable,Finger,Active,11.0
 2384,00-0032060,Eli Harold,,LB,,,,,Inactive,7.0
 246,00-0023564,Darren Sproles,,RB,,,,,Injured Reserve,17.0
 1453,00-0029799,Lerentee McCray,,DE,,,,,Active,9.0
@@ -2574,7 +2574,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5715,00-0034699,R.J. Prince,,OG,,,,,Active,4.0
 3818,00-0032851,Pete Robertson,,OLB,,,,,Active,6.0
 5149,00-0034153,Emmanuel Smith,,LB,,,,,Active,4.0
-2098,00-0031330,Morgan Moses,NE,OL,,OL,Questionable,Foot,Active,12.0
+2098,00-0031330,Morgan Moses,NE,OL,,OL,,,Active,12.0
 5463,00-0034200,Mark Thompson,,RB,,,,,Active,4.0
 5563,00-0034246,Eddy Wilson,,DT,,,,,Active,4.0
 2126,00-0031071,Caraun Reid,LAC,DT,,,,,Active,8.0
@@ -2614,7 +2614,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 944,00-0028130,Matt Bosher,,P,,,,,Active,11.0
 6705, 00-0035658,Taj McGowan,,RB,,,,,Active,3.0
 5030,00-0034828,Harold Landry III,NE,LB,1.0,ROLB,PUP,Undisclosed,Active,8.0
-5927, 00-0035659,Terry McLaurin,WAS,WR,5.0,,IR,Knee,Inactive,7.0
+5927, 00-0035659,Terry McLaurin,WAS,WR,6.0,,IR,Knee,Inactive,7.0
 6348, 00-0035202,Del'Shawn Phillips,LAC,LB,1.0,LILB,,,Active,7.0
 6209, 00-0034922,Ishmael Hyman,,WR,,,,,Inactive,3.0
 5974, 00-0035146,Trace McSorley,,QB,,,,,Active,5.0
@@ -2670,12 +2670,12 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6122, 00-0035629,Jonah Williams,,T,,,Questionable,Shoulder,Active,7.0
 6450, 00-0035040,David Blough,,QB,,,,,Active,5.0
 5489,00-0034556,Kameron Kelly,,FS,,,,,Active,4.0
-5580,00-0034302,Frankie Luvu,WAS,LB,1.0,LILB,,,Active,8.0
+5580,00-0034302,Frankie Luvu,WAS,LB,1.0,LILB,Questionable,Illness,Active,8.0
 5721,00-0034721,Corey Bojorquez,CLE,P,,P,,,Active,8.0
 2004,00-0031344,Cody Latimer,,WR,,,,,Inactive,8.0
 2549,00-0032156,Trevor Siemian,,QB,,,,,Active,11.0
 2147,00-0030761,Joe Thomas,,LB,,,,,Active,9.0
-4995,00-0034365,Ian Thomas,LV,TE,2.0,TE,Questionable,Ankle,Active,8.0
+4995,00-0034365,Ian Thomas,LV,TE,3.0,TE,,,Active,8.0
 269,00-0026345,Pierre Garcon,,WR,,,,,Inactive,14.0
 1064,00-0028912,Vontaze Burfict,,LB,,,,,Active,10.0
 6365, 00-0035367,Carson Meier,,TE,,,,,Active,3.0
@@ -2685,7 +2685,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2513,00-0031956,Anthony Chickillo,,LB,,,,,Injured Reserve,7.0
 5371,00-0034320,Kentavius Street,CHI,DT,3.0,RDT,IR,Knee,Inactive,8.0
 6063, 00-0035457,Tyron Billy-Johnson,,WR,,,,,Active,5.0
-4018,00-0033897,Joe Mixon,,RB,,,Questionable,Foot,Active,9.0
+4018,00-0033897,Joe Mixon,SEA,RB,,,,,Active,9.0
 2319,00-0031547,DeVante Parker,,WR,,,,,Active,9.0
 5314,00-0034437,Logan Cooke,JAX,P,,P,,,Active,8.0
 6319, 00-0035398,Tyree Kinnel,,SS,,,,,Active,3.0
@@ -2790,7 +2790,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 120,00-0016919,Adam Vinatieri,,K,,,,,Injured Reserve,26.0
 5774,00-0034863,Cam Serigne,,TE,,,,,Active,4.0
 2599,00-0032298,Bronson Hill,,RB,,,,,Inactive,7.0
-6011, 00-0035289,Gardner Minshew II,ARI,QB,4.0,QB,IR,Elbow,Inactive,7.0
+6011, 00-0035289,Gardner Minshew II,ARI,QB,3.0,QB,IR,Elbow,Inactive,7.0
 1107,00-0029697,Coby Fleener,,TE,,,,,Inactive,8.0
 5089,00-0034401,Mike White,,QB,,,,,Active,8.0
 142,00-0021678,Tony Romo,,QB,,,,,Inactive,17.0
@@ -2816,7 +2816,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 965,00-0028394,Jake McQuaide,,LS,,,,,Active,15.0
 2428,00-0032188,Vince Mayle,,TE,,,,,Injured Reserve,5.0
 5700,00-0034708,Robert Martin,,RB,,,,,Active,4.0
-5857, 00-0035644,Noah Fant,NO,TE,2.0,TE,Questionable,Calf,Active,7.0
+5857, 00-0035644,Noah Fant,NO,TE,2.0,TE,,,Active,7.0
 3714,00-0032560,Charles Washington,,DB,,,,,Active,7.0
 6730, 00-0035735,Jordan Ta'amu,,QB,,,,,Active,4.0
 1528,00-0030104,Nate Palmer,,LB,,,,,Inactive,7.0
@@ -2859,7 +2859,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5501,00-0034228,Lord Hyeamang,,DT,,,,,Active,4.0
 3202,00-0032392,Austin Hooper,ATL,TE,2.0,TE,,,Active,10.0
 3336,00-0032341,Moritz Bohringer,,TE,,,,,Active,6.0
-4427,00-0033393,Kenny Moore II,PHI,CB,2.0,LCB,,,Active,9.0
+4427,00-0033393,Kenny Moore II,PHI,CB,2.0,LCB,Questionable,Foot,Active,9.0
 5805,00-0034896,Jacob Ohnesorge,,C,,,,,Active,4.0
 391,00-0026968,Ryan Succop,,K,,,,,Active,14.0
 1640,00-0029890,Mike Purcell,,NT,,,,,Active,11.0
@@ -2889,7 +2889,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2525,00-0031622,Bobby Hart,SEA,T,,OL,,,Active,11.0
 4496,00-0033486,Jordan Sterns,,FS,,,,,Active,5.0
 3190,00-0033147,Darron Lee,,LB,,,,,Active,6.0
-1067,00-0029293,Marvin Jones,,WR,,,Questionable,Undisclosed,Active,11.0
+1067,00-0029293,Marvin Jones,,WR,,,,,Active,11.0
 323, 00-0026213,Jamaal Charles,,RB,,,,,Injured Reserve,14.0
 2381,00-0032128,Chris Conley,,WR,,,,,Active,10.0
 2253,00-0031186,Kenneth Acker,,CB,,,,,Injured Reserve,6.0
@@ -2936,7 +2936,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 4299,00-0033229,Andreas Knappe,,OT,,,,,Active,5.0
 6120, 00-0035231,Christian Wilkins,,DT,,,Questionable,Foot,Active,6.0
 6204, 00-0034917,Cole Mazza,,LS,,,,,Active,3.0
-6453, 00-0035045,D.J. Montgomery,IND,WR,8.0,,IR,Abdomen,Inactive,7.0
+6453, 00-0035045,D.J. Montgomery,IND,WR,7.0,,IR,Abdomen,Inactive,7.0
 5587,00-0034315,Chris Warren,,RB,,,,,Active,4.0
 5235,00-0034575,David Wells,,TE,,,,,Active,6.0
 5705,00-0034705,John Franklin,,WR,,,,,Inactive,4.0
@@ -2944,7 +2944,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3177,00-0032966,Corey Coleman,,WR,,,,,Active,6.0
 4075,00-0033880,Charles Harris,,LB,,,,,Active,8.0
 6433, 00-0035122,Silas Stewart,,OLB,,,,,Active,3.0
-5158,00-0034473,Dennis Gardeck,JAX,LB,1.0,LOLB,Questionable,Neck,Active,8.0
+5158,00-0034473,Dennis Gardeck,JAX,LB,1.0,LOLB,,,Active,8.0
 1020,00-0028825,Terrelle Pryor,,WR,,,,,Inactive,11.0
 5570,00-0034309,Chad Beebe,,WR,,,,,Active,4.0
 6494, 00-0035094,Bryan Mone,,DT,,,,,Active,5.0
@@ -2963,7 +2963,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 318,00-0026142,Chris Long,,DE,,,,,Injured Reserve,14.0
 5747,00-0034761,Kayaune Ross,,WR,,,,,Active,4.0
 3207,00-0033066,Andrew Billings,,DT,,,,,Active,10.0
-3281,00-0033051,David Onyemata,NYJ,DT,1.0,LDE,IR,Groin,Inactive,10.0
+3281,00-0033051,David Onyemata,NYJ,DT,1.0,LDE,,,Active,10.0
 3691,00-0032546,Darius Hillary,,CB,,,,,Inactive,6.0
 1031,00-0029419,Dennis Kelly,,T,,,,,Active,11.0
 5301,00-0034265,Anthony Averett,,CB,,,,,Active,7.0
@@ -2983,7 +2983,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 1773,00-0029112,Jacquies Smith,,DE,,,,,Inactive,10.0
 6301, 00-0035669,Nick Scott,CAR,DB,1.0,FS,,,Active,7.0
 3742,00-0032670,Brandon Chubb,,OLB,,,,,Active,6.0
-5049,00-0034782,Harrison Phillips,NYJ,DT,1.0,RDE,,,Active,8.0
+5049,00-0034782,Harrison Phillips,NYJ,DT,1.0,RDE,Questionable,Ankle,Active,8.0
 578,00-0027778,Sam Young,,OT,,,,,Injured Reserve,12.0
 1874,00-0030697,Jamie Meder,,DT,,,,,Active,8.0
 4431,00-0033397,Damarius Travis,,SS,,,,,Active,5.0
@@ -3104,7 +3104,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 2446,00-0031585,MyCole Pruitt,,TE,,,,,Active,10.0
 3193,00-0032384,Germain Ifedi,,OL,,,Questionable,Undisclosed,Active,10.0
 6230, 00-0035452,Javier Edwards,,NT,,,,,Active,3.0
-5045,00-0034348,Courtland Sutton,DEN,WR,2.0,LWR,,,Active,8.0
+5045,00-0034348,Courtland Sutton,DEN,WR,3.0,LWR,,,Active,8.0
 1893,00-0030781,Trey Hopkins,,C,,,,,Active,8.0
 6509, 00-0035105,Marcus Applefield,,OT,,,,,Active,3.0
 1977,00-0030652,Josh Walker,,G,,,,,Inactive,8.0
@@ -3153,7 +3153,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 6272, 00-0034997,Gerri Green,,DE,,,,,Active,4.0
 5624,00-0034509,Keith Ford,,RB,,,,,Inactive,4.0
 6483, 00-0035111,Markus Jones,,OLB,,,,,Active,3.0
-1074,00-0029592,Kevin Zeitler,GB,OG,,OL,Questionable,Back,Active,14.0
+1074,00-0029592,Kevin Zeitler,GB,OG,,OL,,,Active,14.0
 3166,00-0032968,Myles Jack,,LB,,,,,Active,8.0
 5096,00-0034407,Ray-Ray McCloud,,WR,,,Questionable,Undisclosed,Inactive,8.0
 5823, 00-0034909,Tristan Vizcaino,,K,,,,,Active,4.0
@@ -3284,9 +3284,9 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5588,00-0034313,Paul Butler,,TE,,,,,Inactive,5.0
 5526,00-0034203,Darious Williams,,CB,,,NA,Undisclosed,Active,8.0
 2321,00-0031548,Kevin Johnson,,CB,,,,,Injured Reserve,7.0
-5054,00-0034778,Carlton Davis III,NE,CB,1.0,LCB,Questionable,Knee,Active,8.0
+5054,00-0034778,Carlton Davis III,NE,CB,1.0,LCB,,,Active,8.0
 5979, 00-0035533,Ryan Connelly,,LB,,,,,Active,5.0
-4035,00-0033906,Alvin Kamara,NO,RB,2.0,RB,,,Active,9.0
+4035,00-0033906,Alvin Kamara,NO,RB,3.0,RB,,,Active,9.0
 5701,00-0034718,Connor Flagel,,DE,,,,,Active,4.0
 1441,00-0030117,Kerwynn Williams,,RB,,,,,Inactive,7.0
 1540,00-0030528,Robert Alford,,CB,,,,,Active,9.0
@@ -3337,7 +3337,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5641,00-0034537,Chris Worley,,ILB,,,,,Inactive,4.0
 3253,00-0033060,Leonte Carroo,,WR,,,,,Inactive,6.0
 2707,00-0031915,John Timu,,LB,,,,,Inactive,5.0
-4190,00-0033290,Jermaine Eluemunor,NYG,OL,,OL,,,Active,9.0
+4190,00-0033290,Jermaine Eluemunor,NYG,OL,,OL,Questionable,Ankle,Active,9.0
 3292,00-0032409,Willie Henry,,DT,,,,,Active,6.0
 1174,00-0029284,Mike Daniels,CIN,DT,,,,,Active,10.0
 3254,00-0032892,Nick Vigil,,LB,,,,,Active,9.0
@@ -3373,7 +3373,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5237,00-0034478,Chad Kanoff,,QB,,,,,Inactive,4.0
 4030,00-0033887,Reuben Foster,,LB,,,,,Active,5.0
 5145,00-0034149,Luke McNitt,,FB,,,,,Active,4.0
-5904, 00-0035668,David Edwards,NO,OL,,OL,Questionable,Hamstring,Active,7.0
+5904, 00-0035668,David Edwards,NO,OL,,OL,Questionable,Shoulder,Active,7.0
 3199,00-0032765,Michael Thomas,,WR,,,,,Active,8.0
 2454,00-0031592,David Parry,,DT,,,,,Inactive,7.0
 6321, 00-0035135,Tim Ward,,DE,,,,,Active,4.0
@@ -3407,7 +3407,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3331,00-0032895,Jatavis Brown,,LB,,,,,Injured Reserve,6.0
 5978, 00-0035538,Emeke Egbule,,LB,,,,,Active,4.0
 5382,00-0034767,Nick Nelson,,CB,,,,,Active,4.0
-5970, 00-0035500,Greg Dortch,BUF,WR,5.0,RWR,,,Active,7.0
+5970, 00-0035500,Greg Dortch,BUF,WR,6.0,RWR,,,Active,7.0
 1652,00-0029981,Terrell Sinkfield,,WR,3.0,SWR,,,Active,9.0
 5924, 00-0035070,Emanuel Hall,,WR,,,,,Inactive,3.0
 4761,00-0033997,Brady Sheldon,,LB,,,,,Active,5.0
@@ -3467,7 +3467,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5310,00-0034772,Antonio Callaway,,WR,,,,,Active,5.0
 701,00-0027675,Ed Dickson,,TE,,,,,Inactive,12.0
 3228,00-0033053,Sean Davis,NE,DB,,,,,Active,6.0
-5095,00-0034161,Daniel Carlson,MIA,K,,,,,Active,8.0
+5095,00-0034161,Daniel Carlson,MIA,K,1.0,K,,,Active,8.0
 1849,00-0031042,Jace Amaro,,TE,,,,,Inactive,8.0
 902,00-0028114,Dwayne Harris,,WR,,,,,Inactive,11.0
 4410,00-0033333,Horace Richardson,,CB,,,,,Active,5.0
@@ -3567,7 +3567,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 1203,00-0029681,Janoris Jenkins,,CB,,,,,Active,11.0
 2792,00-0031754,Tim Scott,,FS,,,,,Inactive,7.0
 2953,00-0031646,Brett Boyko,,OT,,,,,Inactive,7.0
-4314,00-0033246,Johnny Mundt,PHI,TE,3.0,TE,,,Active,9.0
+4314,00-0033246,Johnny Mundt,PHI,TE,5.0,TE,,,Active,9.0
 6293, 00-0035304,Cullen Gillaspia,,RB,,,,,Inactive,4.0
 4094,00-0033542,Forrest Lamp,,OL,,,,,Inactive,5.0
 362,00-0026957,David Johnson,,TE,,,,,Inactive,11.0
@@ -3674,10 +3674,10 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 5508,00-0034145,Chris Lammons,,CB,,,Questionable,Foot,Active,8.0
 1097,00-0029708,Kendall Wright,,WR,,,,,Inactive,10.0
 445,00-0027114,Thomas Morstead,TEN,P,,P,,,Active,17.0
-6118, 00-0035718,Quinnen Williams,DAL,DT,1.0,RDE,Questionable,Back,Active,7.0
+6118, 00-0035718,Quinnen Williams,DAL,DT,1.0,RDE,,,Active,7.0
 2067,00-0031097,Terrance Mitchell,,DB,,,,,Active,10.0
 1525,00-0030090,Micah Hyde,,DB,,,,,Active,12.0
-4033,00-0033885,David Njoku,LAC,TE,2.0,TE,Questionable,Shoulder,Active,9.0
+4033,00-0033885,David Njoku,LAC,TE,1.0,TE,Questionable,Shoulder,Active,9.0
 5669,00-0034659,Sharif Finch,,LB,,,,,Inactive,4.0
 4152,00-0033951,Marlon Mack,,RB,,,,,Active,7.0
 3194,00-0032758,Vernon Hargreaves,,DB,,,,,Active,6.0
@@ -3787,14 +3787,14 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 3834,00-0032926,K.J. Brent,,WR,,,,,Inactive,6.0
 6530, 00-0035014,Mark McLaurin,,LB,,,,,Active,3.0
 986, 00-0027945,Aldon Smith,,DE,,,,,Active,11.0
-6427, 00-0035021,Ashton Dulin,IND,WR,2.0,SWR,,,Active,7.0
+6427, 00-0035021,Ashton Dulin,IND,WR,3.0,SWR,,,Active,7.0
 4165,00-0033560,Julien Davenport,,T,,,,,Active,7.0
 5278,00-0034205,Jarvion Franklin,,RB,,,,,Active,4.0
 1028,00-0029412,Vinny Curry,,DE,,,,,Active,11.0
 75,00-0026206,Kendall Langford,,DE,,,,,Inactive,12.0
 3306,00-0032780,Jordan Howard,,RB,,,,,Active,6.0
 1494, 00-0030069,Damontre Moore,CAR,DE,,,,,Active,9.0
-4114,00-0033902,Tanoh Kpassagnon,,DE,,,Questionable,Undisclosed,Inactive,9.0
+4114,00-0033902,Tanoh Kpassagnon,,DE,,,,,Inactive,9.0
 2515,00-0031618,Kristjan Sokoli,,DT,,,,,Inactive,5.0
 5873, 00-0035590,Riley Ridley,,WR,,,,,Active,3.0
 1421,00-0030593,Chance Warmack,,G,,,,,Inactive,9.0
@@ -3848,7 +3848,7 @@ sleeper_id,player_id,player_name,team,position,depth_chart_order,depth_chart_pos
 4158,00-0033784,Eddie Jackson,,DB,,,,,Active,8.0
 1788,00-0031089,Beau Allen,,NT,,,,,Active,8.0
 1126,00-0029682,Brock Osweiler,,QB,,,,,Injured Reserve,10.0
-5493,00-0034573,Charvarius Ward,IND,CB,1.0,LCB,Out,Knee,Active,8.0
+5493,00-0034573,Charvarius Ward,IND,CB,1.0,LCB,,,Active,8.0
 6054, 00-0035446,Derrick Baity,,CB,,,,,Active,3.0
 5767,00-0034840,Adonis Alexander,NO,DB,,,,,Inactive,4.0
 1095,00-0029529,Coty Sensabaugh,,CB,,,,,Active,10.0
